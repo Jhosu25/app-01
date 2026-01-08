@@ -1,10 +1,11 @@
 import { StatusBar } from 'expo-status-bar';
 import { StyleSheet, Text, View } from 'react-native';
 import BottomTab from './navigations/BottomNavigator';
+import StackNav from './navigations/StackNavigator';
 
 export default function App() {
   return (
-    <BottomTab></BottomTab>
+    <StackNav></StackNav>
   );
 }
 

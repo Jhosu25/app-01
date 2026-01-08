@@ -4,7 +4,7 @@ import React, { useState } from 'react'
 // CALCULADORA, TRANSFORMAR DE C A F
 //UN CAMPO DE TEXTO Y UN BOTON
 
-export default function FormularioScreen() {
+export default function TransformacionScreen() {
 
   const [centigr, setCentigr] = useState(0)
   const [farenht, setFarenht] = useState(0)
