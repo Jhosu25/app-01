@@ -5,13 +5,11 @@ import StackNav from './navigations/StackNavigator';
 import Formulario1Screen from './screens/Formulario1Screen';
 import JuegosScreen from './screens/JuegosScreen';
 import Formulario3Screen from './screens/Formulario3Screen';
+import MainNav from './navigations/MainNavigator';
 
 export default function App() {
   return (
-    //<StackNav></StackNav>
-    //<Formulario1Screen></Formulario1Screen>
-    //<JuegosScreen></JuegosScreen>
-    <Formulario3Screen></Formulario3Screen>
+    <MainNav></MainNav>
   );
 }
 
